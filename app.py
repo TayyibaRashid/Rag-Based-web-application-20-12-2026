@@ -30,7 +30,7 @@ CHUNK_SIZE = 800          # characters per chunk
 CHUNK_OVERLAP = 100       # characters shared between neighbouring chunks
 TOP_K = 4                 # number of chunks retrieved for each question
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-120b"
 NOT_FOUND_MESSAGE = "I could not find this information in the uploaded document"
 
 # The system prompt tells the LLM how it must behave.
